@@ -1,0 +1,51 @@
+name: Nightly IEX prices
+on:
+  schedule:
+    - cron: '30 11 * * 2-6'   # 5:30 AM Central, Tue-Sat, after IEX posts the previous day's file
+  workflow_dispatch:
+    inputs:
+      date:
+        description: 'Trading day to load (YYYYMMDD); blank = previous weekday'
+        required: false
+permissions:
+  contents: write
+concurrency:
+  group: nightly-prices
+  cancel-in-progress: false
+jobs:
+  prices:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - name: Pick the trading day
+        id: day
+        run: |
+          d="${{ github.event.inputs.date }}"
+          if [ -z "$d" ]; then
+            d=$(python3 -c 'import datetime as t; x=t.date.today()-t.timedelta(1)
+          while x.weekday()>4: x-=t.timedelta(1)
+          print(x.strftime("%Y%m%d"))')
+          fi
+          echo "d=$d" >> "$GITHUB_OUTPUT"
+          echo "iso=${d:0:4}-${d:4:2}-${d:6:2}" >> "$GITHUB_OUTPUT"
+      - name: Download and parse IEX HIST
+        id: parse
+        run: |
+          set +e
+          bash scripts/fetch_hist.sh "${{ steps.day.outputs.d }}"
+          rc=$?
+          if [ $rc -eq 3 ]; then echo "skip=1" >> "$GITHUB_OUTPUT"; exit 0; fi
+          exit $rc
+      - name: Build prices.json
+        if: steps.parse.outputs.skip != '1'
+        run: python3 scripts/build_prices.py day.json "${{ steps.day.outputs.iso }}"
+      - name: Commit
+        if: steps.parse.outputs.skip != '1'
+        run: |
+          git config user.name "stockcraft-prices bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add prices.json history.json
+          git diff --cached --quiet && exit 0
+          git commit -m "Prices for ${{ steps.day.outputs.iso }}"
+          git push
