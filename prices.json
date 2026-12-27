@@ -1,0 +1,482 @@
+{
+ "AAPL": {
+  "price": 337.98,
+  "pct": null,
+  "series": [
+   337.98
+  ],
+  "asOf": "2026-12-18"
+ },
+ "AFK": {
+  "price": 23.75,
+  "pct": null,
+  "series": [
+   23.75
+  ],
+  "asOf": "2026-12-18"
+ },
+ "AMD": {
+  "price": 512.885,
+  "pct": null,
+  "series": [
+   512.885
+  ],
+  "asOf": "2026-12-18"
+ },
+ "AMX": {
+  "price": 24.625,
+  "pct": null,
+  "series": [
+   24.625
+  ],
+  "asOf": "2026-12-18"
+ },
+ "AMZN": {
+  "price": 264.68,
+  "pct": null,
+  "series": [
+   264.68
+  ],
+  "asOf": "2026-12-18"
+ },
+ "ASML": {
+  "price": 1435.59,
+  "pct": null,
+  "series": [
+   1435.59
+  ],
+  "asOf": "2026-12-18"
+ },
+ "AVGO": {
+  "price": 391.28,
+  "pct": null,
+  "series": [
+   391.28
+  ],
+  "asOf": "2026-12-18"
+ },
+ "AZN": {
+  "price": 173.39,
+  "pct": null,
+  "series": [
+   173.39
+  ],
+  "asOf": "2026-12-18"
+ },
+ "BAC": {
+  "price": 46.57,
+  "pct": null,
+  "series": [
+   46.57
+  ],
+  "asOf": "2026-12-18"
+ },
+ "COIN": {
+  "price": 93.67,
+  "pct": null,
+  "series": [
+   93.67
+  ],
+  "asOf": "2026-12-18"
+ },
+ "COST": {
+  "price": 1040.705,
+  "pct": null,
+  "series": [
+   1040.705
+  ],
+  "asOf": "2026-12-18"
+ },
+ "CVX": {
+  "price": 200.66,
+  "pct": null,
+  "series": [
+   200.66
+  ],
+  "asOf": "2026-12-18"
+ },
+ "DIS": {
+  "price": 129.12,
+  "pct": null,
+  "series": [
+   129.12
+  ],
+  "asOf": "2026-12-18"
+ },
+ "EWJ": {
+  "price": 88.64,
+  "pct": null,
+  "series": [
+   88.64
+  ],
+  "asOf": "2026-12-18"
+ },
+ "EWW": {
+  "price": 68.885,
+  "pct": null,
+  "series": [
+   68.885
+  ],
+  "asOf": "2026-12-18"
+ },
+ "EWY": {
+  "price": 125.41,
+  "pct": null,
+  "series": [
+   125.41
+  ],
+  "asOf": "2026-12-18"
+ },
+ "EWZ": {
+  "price": 29.665,
+  "pct": null,
+  "series": [
+   29.665
+  ],
+  "asOf": "2026-12-18"
+ },
+ "EZA": {
+  "price": 59.56,
+  "pct": null,
+  "series": [
+   59.56
+  ],
+  "asOf": "2026-12-18"
+ },
+ "F": {
+  "price": 11.86,
+  "pct": null,
+  "series": [
+   11.86
+  ],
+  "asOf": "2026-12-18"
+ },
+ "GM": {
+  "price": 85.095,
+  "pct": null,
+  "series": [
+   85.095
+  ],
+  "asOf": "2026-12-18"
+ },
+ "GOOGL": {
+  "price": 282.45,
+  "pct": null,
+  "series": [
+   282.45
+  ],
+  "asOf": "2026-12-18"
+ },
+ "HDB": {
+  "price": 28.63,
+  "pct": null,
+  "series": [
+   28.63
+  ],
+  "asOf": "2026-12-18"
+ },
+ "HOOD": {
+  "price": 73.16,
+  "pct": null,
+  "series": [
+   73.16
+  ],
+  "asOf": "2026-12-18"
+ },
+ "ILF": {
+  "price": 29.22,
+  "pct": null,
+  "series": [
+   29.22
+  ],
+  "asOf": "2026-12-18"
+ },
+ "INDA": {
+  "price": 52.92,
+  "pct": null,
+  "series": [
+   52.92
+  ],
+  "asOf": "2026-12-18"
+ },
+ "INFY": {
+  "price": 12.03,
+  "pct": null,
+  "series": [
+   12.03
+  ],
+  "asOf": "2026-12-18"
+ },
+ "INTC": {
+  "price": 58.86,
+  "pct": null,
+  "series": [
+   58.86
+  ],
+  "asOf": "2026-12-18"
+ },
+ "JPM": {
+  "price": 304.19,
+  "pct": null,
+  "series": [
+   304.19
+  ],
+  "asOf": "2026-12-18"
+ },
+ "KB": {
+  "price": 103.75,
+  "pct": null,
+  "series": [
+   103.75
+  ],
+  "asOf": "2026-12-18"
+ },
+ "KO": {
+  "price": 93.39,
+  "pct": null,
+  "series": [
+   93.39
+  ],
+  "asOf": "2026-12-18"
+ },
+ "MCD": {
+  "price": 282.58,
+  "pct": null,
+  "series": [
+   282.58
+  ],
+  "asOf": "2026-12-18"
+ },
+ "META": {
+  "price": 712.45,
+  "pct": null,
+  "series": [
+   712.45
+  ],
+  "asOf": "2026-12-18"
+ },
+ "MRNA": {
+  "price": 240.66,
+  "pct": null,
+  "series": [
+   240.66
+  ],
+  "asOf": "2026-12-18"
+ },
+ "MSFT": {
+  "price": 452.365,
+  "pct": null,
+  "series": [
+   452.365
+  ],
+  "asOf": "2026-12-18"
+ },
+ "MU": {
+  "price": 806.55,
+  "pct": null,
+  "series": [
+   806.55
+  ],
+  "asOf": "2026-12-18"
+ },
+ "NKE": {
+  "price": 31.76,
+  "pct": null,
+  "series": [
+   31.76
+  ],
+  "asOf": "2026-12-18"
+ },
+ "NU": {
+  "price": 12.77,
+  "pct": null,
+  "series": [
+   12.77
+  ],
+  "asOf": "2026-12-18"
+ },
+ "NVDA": {
+  "price": 141.34,
+  "pct": null,
+  "series": [
+   141.34
+  ],
+  "asOf": "2026-12-18"
+ },
+ "PLTR": {
+  "price": 204.315,
+  "pct": null,
+  "series": [
+   204.315
+  ],
+  "asOf": "2026-12-18"
+ },
+ "QCOM": {
+  "price": 168.84,
+  "pct": null,
+  "series": [
+   168.84
+  ],
+  "asOf": "2026-12-18"
+ },
+ "QQQ": {
+  "price": 677.8,
+  "pct": null,
+  "series": [
+   677.8
+  ],
+  "asOf": "2026-12-18"
+ },
+ "SCHD": {
+  "price": 34.205,
+  "pct": null,
+  "series": [
+   34.205
+  ],
+  "asOf": "2026-12-18"
+ },
+ "SMCI": {
+  "price": 26.08,
+  "pct": null,
+  "series": [
+   26.08
+  ],
+  "asOf": "2026-12-18"
+ },
+ "SNDK": {
+  "price": 92.32,
+  "pct": null,
+  "series": [
+   92.32
+  ],
+  "asOf": "2026-12-18"
+ },
+ "SONY": {
+  "price": 25.47,
+  "pct": null,
+  "series": [
+   25.47
+  ],
+  "asOf": "2026-12-18"
+ },
+ "SPY": {
+  "price": 727.31,
+  "pct": null,
+  "series": [
+   727.31
+  ],
+  "asOf": "2026-12-18"
+ },
+ "T": {
+  "price": 23.6,
+  "pct": null,
+  "series": [
+   23.6
+  ],
+  "asOf": "2026-12-18"
+ },
+ "TM": {
+  "price": 206.38,
+  "pct": null,
+  "series": [
+   206.38
+  ],
+  "asOf": "2026-12-18"
+ },
+ "TSLA": {
+  "price": 393.46,
+  "pct": null,
+  "series": [
+   393.46
+  ],
+  "asOf": "2026-12-18"
+ },
+ "TSM": {
+  "price": 354.84,
+  "pct": null,
+  "series": [
+   354.84
+  ],
+  "asOf": "2026-12-18"
+ },
+ "V": {
+  "price": 428.13,
+  "pct": null,
+  "series": [
+   428.13
+  ],
+  "asOf": "2026-12-18"
+ },
+ "VALE": {
+  "price": 9.67,
+  "pct": null,
+  "series": [
+   9.67
+  ],
+  "asOf": "2026-12-18"
+ },
+ "VEA": {
+  "price": 64.65,
+  "pct": null,
+  "series": [
+   64.65
+  ],
+  "asOf": "2026-12-18"
+ },
+ "VOO": {
+  "price": 670.68,
+  "pct": null,
+  "series": [
+   670.68
+  ],
+  "asOf": "2026-12-18"
+ },
+ "VXUS": {
+  "price": 76.89,
+  "pct": null,
+  "series": [
+   76.89
+  ],
+  "asOf": "2026-12-18"
+ },
+ "VZ": {
+  "price": 50.04,
+  "pct": null,
+  "series": [
+   50.04
+  ],
+  "asOf": "2026-12-18"
+ },
+ "WDC": {
+  "price": 365.18,
+  "pct": null,
+  "series": [
+   365.18
+  ],
+  "asOf": "2026-12-18"
+ },
+ "WMT": {
+  "price": 121.76,
+  "pct": null,
+  "series": [
+   121.76
+  ],
+  "asOf": "2026-12-18"
+ },
+ "XOM": {
+  "price": 154.22,
+  "pct": null,
+  "series": [
+   154.22
+  ],
+  "asOf": "2026-12-18"
+ },
+ "_meta": {
+  "asOf": "2026-12-18",
+  "source": "IEX HIST (TOPS): last regular-hours trade on IEX",
+  "credit": "Data provided for free by IEX. By accessing or using IEX Historical Data, you agree to the IEX Historical Data Terms of Use.",
+  "creditUrl": "https://www.iex.io/legal/hist-data-terms",
+  "note": "Prices reflect trading on IEX only, not other markets, and are a reference point rather than a basis for trading decisions.",
+  "tickersWithPrice": 59
+ }
+}
