@@ -51,8 +51,9 @@ def main():
     out['_meta'] = {
         'asOf': date,
         'source': 'IEX HIST (TOPS): last regular-hours trade on IEX',
-        'credit': 'Data provided for free by IEX.',
-        'creditUrl': 'https://iextrading.com/iex-historical-data-terms/',
+        'credit': ('Data provided for free by IEX. By accessing or using IEX Historical Data, '
+                   'you agree to the IEX Historical Data Terms of Use.'),
+        'creditUrl': 'https://www.iex.io/legal/hist-data-terms',
         'note': ('Prices reflect trading on IEX only, not other markets, and are '
                  'a reference point rather than a basis for trading decisions.'),
         'tickersWithPrice': got,

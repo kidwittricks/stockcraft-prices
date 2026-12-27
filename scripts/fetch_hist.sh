@@ -1,24 +1,16 @@
 #!/usr/bin/env bash
 # Stream the IEX HIST TOPS file for one trading day through the parser.
-# Usage: fetch_hist.sh YYYYMMDD  -> writes day.json, exits 3 if IEX has no file
+# IEX lists its free next-day files (last few trading days only) on one index page.
+# Usage: fetch_hist.sh YYYYMMDD  -> writes day.json, exits 3 if IEX has no file for that day
 set -euo pipefail
 d="$1"
-meta=$(curl -fsSL --retry 3 "https://iextrading.com/api/1.0/hist?date=${d}" || true)
-link=$(printf '%s' "$meta" | python3 -c '
-import json, sys
-try:
-    data = json.load(sys.stdin)
-except Exception:
-    sys.exit(0)
-if isinstance(data, dict):
-    data = data.get(sys.argv[1], [])
-for f in data or []:
-    if str(f.get("feed", "")).upper() == "TOPS":
-        print(f["link"]); break
-' "$d")
+index="https://marketdata.iex.io/equities/pcaps/index.html"
+ua="stockcraft-prices/1.0 (+https://github.com/kidwittricks/stockcraft-prices)"
+page=$(curl -fsSL --retry 3 -A "$ua" "$index" || true)
+link=$(printf '%s' "$page" | grep -oE "https://marketdata\.iex\.io/equities/pcaps/[0-9]{4}/[0-9]{2}/${d}_IEXTP1_TOPS1\.6\.pcap\.gz" | head -1 || true)
 if [ -z "$link" ]; then
-  echo "IEX has no TOPS file for ${d} (holiday, weekend, or not published yet)"
+  echo "IEX lists no TOPS file for ${d} (holiday, weekend, not published yet, or older than IEX keeps)"
   exit 3
 fi
-echo "Downloading TOPS for ${d}"
-curl -fsSL --retry 3 "$link" | gunzip -c | python3 scripts/parse_tops.py tickers.txt > day.json
+echo "Downloading $link"
+curl -fsSL --retry 5 --retry-delay 10 -A "$ua" "$link" | gunzip -c | python3 scripts/parse_tops.py tickers.txt > day.json
